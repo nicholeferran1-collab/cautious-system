@@ -6,7 +6,10 @@ I build practical, offline-ready web apps and automation scripts directly from a
 
 ### Featured Projects
 ### Featured Repository
-- **[operations-templates (https://github.com/nicholeferran1-collab/cautious-system/edit/main/README.md)operations-templates)** — Reusable Markdown checklists and SOPs for customer follow-ups, scheduling, and daily front-desk operations.
+https://github.com/nicholeferran1-collab/operations-templates
+# Operations & Customer Support Templates
+
+A collection of clean Reusable Markdown checklists and SOPs for customer follow-ups, scheduling, and daily front-desk operations.
 
 | Project | What It Does | Key Tech |
 | :--- | :--- | :--- |
