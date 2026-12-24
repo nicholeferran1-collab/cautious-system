@@ -8,6 +8,8 @@ I build practical, offline-ready web apps and automation scripts directly from a
 ### Featured Repository
 https://github.com/nicholeferran1-collab/operations-templates
 # Operations & Customer Support Templates
+- **[linux-and-python-notes](https://github.com/nicholeferran1-collab/linux-and-python-notes)** — Cheat sheet of Android/Acode Linux terminal commands, Python basics, Git workflows, and quick troubleshooting steps.
+
 
 A collection of clean Reusable Markdown checklists and SOPs for customer follow-ups, scheduling, and daily front-desk operations.
 
